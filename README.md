@@ -59,7 +59,7 @@ At **Code Clan**, I build RAG pipelines, optimize LLM agent workflows, and devel
 
 | Team | Role | Period |
 | :--- | :--- | :--- |
-| **Code Clan** · Australia, remote | Lead Full-Stack AI Engineer | Jun 2023 - Present |
+| **Code Clan** · Australia, remote | Lead Full-Stack AI Engineer | Jun 2023 – Nov 2026 |
 | **Decision Tree Technology** · Canada, remote | Senior Full-Stack Engineer | Jan 2022 - Aug 2023 |
 | **Tesla Exchange** · UAE, remote | Senior Full-Stack Engineer | Aug 2020 - May 2022 |
 | **Sepid System Sharif** · Tehran | Full-Stack Engineer | May 2017 - Aug 2020 |
@@ -77,7 +77,7 @@ A few public repositories to explore:
 <details>
 <summary>A little more about me</summary>
 
-**Education:** BSc in Computer Software Engineering, University of Kurdistan (2010-2014).
+**Education:** BSc in Computer Software Engineering, University of Kurdistan (2010-2015).
 
 **Languages:** English (C1), Persian (native), Kurdish (native).
 
